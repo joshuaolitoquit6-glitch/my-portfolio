@@ -3,35 +3,141 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Joshua Quijano Olitoquit, a Computer Science student.">
-  <title>Joshua Quijano Olitoquit | Portfolio</title>
-  <style>
-    :root{--bg:#0b1020;--panel:#121a2e;--text:#eef2ff;--muted:#a8b2ca;--accent:#7c9cff;--line:#26324d}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1050px,90%);margin:auto}
-    header{position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
-    nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:800;letter-spacing:.5px}.logo span{color:var(--accent)}nav ul{display:flex;gap:24px;list-style:none;padding:0;margin:0;color:var(--muted);font-size:.95rem}nav a:hover{color:var(--text)}
-    .hero{padding:105px 0 90px;display:grid;grid-template-columns:1.5fr .8fr;gap:45px;align-items:center}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
-    h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;margin:15px 0 20px;letter-spacing:-2px}.hero p,.section-intro{color:var(--muted);max-width:620px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-    .btn{display:inline-block;padding:12px 19px;border-radius:10px;background:var(--accent);color:#081126;font-weight:700}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
-    .profile-card{background:linear-gradient(145deg,#192542,#10182b);border:1px solid var(--line);border-radius:22px;padding:30px;text-align:center}.avatar{width:130px;height:130px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:#26365d;color:#cbd7ff;font-size:3rem;font-weight:800;border:4px solid #40578f}.profile-card h2{margin:8px 0 2px}.profile-card p{color:var(--muted);margin:0}
-    section{padding:68px 0;border-top:1px solid var(--line)}h2.section-title{font-size:2rem;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px}.card h3{margin:0 0 8px}.card p,.card li{color:var(--muted)}.card ul{padding-left:20px;margin-bottom:0}.tag-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.tag{border:1px solid var(--line);background:#17223b;color:#dce5ff;padding:8px 12px;border-radius:999px;font-size:.9rem}
-    .contact-card{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}.contact-card a{background:var(--panel);border:1px solid var(--line);padding:14px 18px;border-radius:12px;color:#dce5ff}footer{padding:28px 0;color:var(--muted);text-align:center;border-top:1px solid var(--line);font-size:.9rem}
-    @media(max-width:700px){nav{align-items:flex-start;padding:18px 0;flex-direction:column}nav ul{gap:15px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:70px 0}.grid{grid-template-columns:1fr}}
-  </style>
+  <meta name="description" content="Joshua Quijano Olitoquit — Computer Science student portfolio.">
+  <title>Joshua Quijano Olitoquit | My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header><div class="wrap"><nav><a class="logo" href="#home">JQO<span>.</span></a><ul><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></nav></div></header>
-  <main>
-    <div class="wrap hero" id="home">
-      <div><div class="eyebrow">Computer Science Student</div><h1>Hi, I'm Joshua<br>Quijano Olitoquit.</h1><p>I'm a college student interested in technology, learning how things work, and building my skills in programming and web development. This portfolio is a little introduction to who I am and what I'm learning.</p><div class="actions"><a class="btn" href="#contact">Get in touch</a><a class="btn secondary" href="#about">Learn more</a></div></div>
-      <aside class="profile-card"><div class="avatar">JQ</div><h2>Joshua Quijano Olitoquit</h2><p>Student • Aspiring Developer</p></aside>
-    </div>
-    <section id="about"><div class="wrap"><div class="eyebrow">A little about me</div><h2 class="section-title">About Me</h2><p class="section-intro">I'm currently studying Computer Science at the Asian Institute of Science and Technology. I enjoy exploring technology, learning new things, and improving through hands-on activities and projects.</p><div class="grid"><article class="card"><h3>My Interests</h3><p>Technology, computers, programming, and discovering new ways to solve problems.</p></article><article class="card"><h3>My Hobbies</h3><p>When I'm not studying, I enjoy playing online games and watching movies.</p></article></div></div></section>
-    <section id="education"><div class="wrap"><div class="eyebrow">My journey</div><h2 class="section-title">Education</h2><div class="grid"><article class="card"><h3>College</h3><p>Asian Institute of Science and Technology</p><p>Computer Science</p></article><article class="card"><h3>Senior High School</h3><p>Victorious Christian Montessori</p></article></div></div></section>
-    <section id="skills"><div class="wrap"><div class="eyebrow">What I'm building</div><h2 class="section-title">Skills</h2><p class="section-intro">These are skills I'm developing through my studies, practice, and school activities.</p><div class="tag-list"><span class="tag">Basic HTML</span><span class="tag">Basic CSS</span><span class="tag">Python Fundamentals</span><span class="tag">Problem Solving</span><span class="tag">Logical Thinking</span><span class="tag">Teamwork</span><span class="tag">Communication</span><span class="tag">Willingness to Learn</span></div></div></section>
-    <section id="contact"><div class="wrap"><div class="eyebrow">Let's connect</div><h2 class="section-title">Contact Me</h2><p class="section-intro">Have a question or want to connect? Feel free to reach out.</p><div class="contact-card"><a href="mailto:joshuaolitoquit6@gmail.com">✉ joshuaolitoquit6@gmail.com</a><a href="https://instagram.com/I3josh" target="_blank" rel="noopener noreferrer">Instagram: @I3josh</a></div></div></section>
-  </main>
-  <footer><div class="wrap">© 2026 Joshua Quijano Olitoquit. Built with HTML and CSS.</div></footer>
+  <div id="portfolio-page">
+    <nav class="top-navbar">
+      <div class="nav-inner">
+        <a class="brand" href="#about" aria-label="Joshua's Portfolio home">
+          <span class="logo-circle">JQ</span><span>My Portfolio</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul id="nav-menu">
+          <li><a href="#about" class="nav-link active">About Me</a></li>
+          <li><a href="#learn" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#achievements" class="nav-link">Projects</a></li>
+          <li><a href="#multimedia" class="nav-link">Hobbies</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="portfolio-container">
+      <section class="tab-content" id="about">
+        <div class="card profile">
+          <div class="profile-avatar" aria-label="Joshua's initials">JQO</div>
+          <p class="eyebrow">Computer Science Student</p>
+          <h1>Hi! I'm Joshua Quijano Olitoquit.</h1>
+          <p class="intro">I am a college student who is passionate about technology, computers, and learning new things. I enjoy exploring how technology works and improving my skills through school activities and personal projects.</p>
+          <hr>
+          <h2>My Goal</h2>
+          <p>My goal is to finish my studies, continue improving my skills, and build a career where I can use what I have learned to create useful things and support my family.</p>
+          <hr>
+          <h2>Contact Info</h2>
+          <p><strong>Email:</strong> <a href="mailto:joshuaolitoquit6@gmail.com">joshuaolitoquit6@gmail.com</a></p>
+          <p><strong>Instagram:</strong> <a href="https://instagram.com/I3josh" target="_blank" rel="noopener noreferrer">@I3josh</a></p>
+        </div>
+      </section>
+
+      <section class="tab-content" id="learn">
+        <div class="card">
+          <p class="eyebrow">My background</p>
+          <h2>Education</h2>
+          <div class="timeline">
+            <article class="info-box">
+              <span class="date-label">College</span>
+              <h3>Asian Institute of Science and Technology</h3>
+              <p>Bachelor of Science in Computer Science</p>
+            </article>
+            <article class="info-box">
+              <span class="date-label">Senior High School</span>
+              <h3>Victorious Christian Montessori</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-content" id="skills">
+        <div class="card">
+          <p class="eyebrow">What I'm learning</p>
+          <h2>My Skills</h2>
+          <div class="skills-grid">
+            <article class="skill-box"><h3>HTML &amp; CSS</h3><p>Building and styling simple web pages.</p></article>
+            <article class="skill-box"><h3>Python Fundamentals</h3><p>Learning programming basics and writing simple programs.</p></article>
+            <article class="skill-box"><h3>Problem Solving</h3><p>Breaking down tasks and thinking through possible solutions.</p></article>
+            <article class="skill-box"><h3>Time Management</h3><p>Organizing school tasks and working toward deadlines.</p></article>
+            <article class="skill-box"><h3>Teamwork</h3><p>Sharing ideas and collaborating on school activities.</p></article>
+            <article class="skill-box"><h3>Willingness to Learn</h3><p>Continuously improving and exploring new technologies.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-content" id="achievements">
+        <div class="card">
+          <p class="eyebrow">School work</p>
+          <h2>Projects &amp; Activities</h2>
+          <div class="skills-grid">
+            <article class="skill-box"><h3>Personal Portfolio</h3><p>A responsive website introducing my background, education, interests, and developing skills.</p></article>
+            <article class="skill-box"><h3>Python Programming Activities</h3><p>Practice projects focused on programming fundamentals, logic, and problem solving.</p></article>
+            <article class="skill-box"><h3>Computer Science Projects</h3><p>Collaborative school activities involving research, presentations, and technology concepts.</p></article>
+          </div>
+          <p class="note">This section highlights school projects and learning activities rather than claiming awards or certificates.</p>
+        </div>
+      </section>
+
+      <section class="tab-content" id="multimedia">
+        <div class="card">
+          <p class="eyebrow">Outside the classroom</p>
+          <h2>Multimedia &amp; Hobbies</h2>
+          <h3>Featured Video</h3>
+          <div class="video-container">
+            <iframe src="https://www.youtube-nocookie.com/embed/hQ5I9cUqnZY" title="Featured YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <hr>
+          <h3>My Hobbies</h3>
+          <ul class="custom-list">
+            <li><strong>Playing Online Games:</strong> I enjoy playing online games during my free time.</li>
+            <li><strong>Watching Movies:</strong> I like watching movies to relax and enjoy different stories.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Joshua Quijano Olitoquit · My Portfolio</footer>
+  </div>
+  <script>
+    const links = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('.tab-content');
+    const menu = document.getElementById('nav-menu');
+    const toggle = document.getElementById('menu-toggle');
+
+    function showSection(id, clickedLink) {
+      sections.forEach(section => section.classList.toggle('active', section.id === id));
+      links.forEach(link => link.classList.toggle('active', link === clickedLink));
+      if (clickedLink) history.replaceState(null, '', '#' + id);
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+
+    links.forEach(link => {
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        showSection(link.getAttribute('href').slice(1), link);
+      });
+    });
+
+    toggle.addEventListener('click', () => {
+      const isOpen = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    const initialId = location.hash.slice(1);
+    if (initialId && document.getElementById(initialId)) {
+      const initialLink = [...links].find(link => link.getAttribute('href') === '#' + initialId);
+      showSection(initialId, initialLink);
+    }
+  </script>
 </body>
 </html>
