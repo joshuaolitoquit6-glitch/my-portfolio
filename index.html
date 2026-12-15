@@ -137,6 +137,8 @@
     if (initialId && document.getElementById(initialId)) {
       const initialLink = [...links].find(link => link.getAttribute('href') === '#' + initialId);
       showSection(initialId, initialLink);
+    } else {
+      showSection('about', links[0]);
     }
   </script>
 </body>
